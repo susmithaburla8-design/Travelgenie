@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48" fill="none">
+  <defs>
+    <linearGradient id="tgLogoGrad" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1769AA"/>
+      <stop offset="100%" stop-color="#16A6A1"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#tgLogoGrad)"/>
+  <path d="M24 10C17.4 10 12 15.2 12 21.6C12 29.4 24 38.5 24 38.5C24 38.5 36 29.4 36 21.6C36 15.2 30.6 10 24 10Z" stroke="#FFFFFF" stroke-width="2" fill="#FFFFFF" fill-opacity="0.14"/>
+  <path d="M17.2 22.8L30.4 16.6L25.8 29.6L23.2 24.6L17.2 22.8Z" fill="#FFFFFF"/>
+  <path d="M35.5 8.5L36.7 11L39.2 12.2L36.7 13.4L35.5 15.9L34.3 13.4L31.8 12.2L34.3 11L35.5 8.5Z" fill="#E5B85C"/>
+  <text x="56" y="27" font-family="Poppins, sans-serif" font-weight="600" font-size="20" fill="#101B2D">Travel<tspan fill="#16A6A1">Genie</tspan></text>
+  <text x="56" y="40" font-family="Inter, sans-serif" font-weight="500" font-size="9.5" letter-spacing="0.6" fill="#64748B">YOUR JOURNEY. OUR INTELLIGENCE.</text>
+</svg>

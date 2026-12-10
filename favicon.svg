@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="tgFavGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1769AA"/>
+      <stop offset="55%" stop-color="#16A6A1"/>
+      <stop offset="100%" stop-color="#101B2D"/>
+    </linearGradient>
+    <linearGradient id="tgGold" x1="20" y1="14" x2="48" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6D58E"/>
+      <stop offset="100%" stop-color="#E5B85C"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#tgFavGrad)"/>
+  <!-- Location pin silhouette -->
+  <path d="M32 12C22.6 12 15 19.4 15 28.6C15 39.8 32 53 32 53C32 53 49 39.8 49 28.6C49 19.4 41.4 12 32 12Z" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-width="2.4"/>
+  <!-- Navigation paper-plane / compass wing -->
+  <path d="M22 30.5L41.5 21.5L34.5 40.5L30.8 33.2L22 30.5Z" fill="#FFFFFF"/>
+  <!-- AI intelligence spark -->
+  <path d="M46 13L47.6 16.4L51 18L47.6 19.6L46 23L44.4 19.6L41 18L44.4 16.4L46 13Z" fill="url(#tgGold)"/>
+</svg>
